@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1220px;
+    background-color: #00ab6b;
+}
+.div1 video{
+    margin-left: 30px;
+    margin-top: 180px;
+}
+.div2{
+    background-color: black;
+    height: 460px;
+    width: 343px;
+    margin-left: 842px;
+    margin-top: -425px;
+}
+h5{
+    color: rgb(169, 167, 167);
+    margin-left: 50px;
+    line-height: 30px;
+}
+h4{
+    color: #fff;
+    margin-left: 50px;
+    line-height: 30px;
+}
+.bt{
+    font-size: 28px;
+    background-color: #000;
+    border:2px solid #00ab6b;
+    border-radius: 3px;
+    color: #fff;
+    margin-left: 41px;
+    margin-top: 5px;
+}
+.bt:hover{
+    background-color: #00ab6b;
+    color: #000;
+    cursor: pointer;
+}
+.btn{
+    font-size: 28px;
+    background-color: #000;
+    border:2px solid #00ab6b;
+    border-radius: 3px;
+    color: #fff;
+    margin-left: 41px;
+    margin-top: 19px;
+}
+.btn:hover{
+    background-color: #00ab6b;
+    color: #000;
+    cursor: pointer;
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1220px;
+    background-color: #00ab6b;
+}
+h3{
+    color:#fff;
+}
+.div3{
+    background-color: #00ab6b;
+}
+.div5{
+    margin-top:80px
+}
